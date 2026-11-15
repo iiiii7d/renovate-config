@@ -90,7 +90,7 @@
     {
       "customType": "regex",
       "managerFilePatterns": [
-        "/(^|/)hk\\.pkl$/"
+        "/\\.pkl$/"
       ],
       "matchStrings": [
         "(?:amends|import) \"package://github\\.com/jdx/hk/releases/download/v(?<currentValue>.+?)/hk@(.+?)#/.*?\\.pkl\"",
@@ -102,7 +102,7 @@
     {
       "customType": "regex",
       "managerFilePatterns": [
-        "/(^|/)hk\\.pkl$/"
+        "/\\.pkl$/"
       ],
       "matchStrings": [
         "(?:amends|import) \"package://github\\.com/iiiii7d/hk/releases/download/v(?<currentValue>.+?)/hk@(.+?)#/.*?\\.pkl\"",
