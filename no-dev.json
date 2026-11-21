@@ -30,7 +30,7 @@
     },
     {
       "matchCategories": ["ci"],
-      "matchDepNames": ["iiiii7d/cargo-msrv-workflow"],
+      "matchDepNames": ["iiiii7d/hk"],
       "minimumReleaseAge": "0 days"
     },
     {
