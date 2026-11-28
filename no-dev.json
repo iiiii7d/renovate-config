@@ -29,8 +29,7 @@
       "automerge": true
     },
     {
-      "matchCategories": ["ci"],
-      "matchDepNames": ["iiiii7d/hk"],
+      "matchPackageNames": ["iiiii7d/hk"],
       "minimumReleaseAge": "0 days"
     },
     {
@@ -58,7 +57,7 @@
     },
     {
       "matchPackageNames": ["/\\bhk\\b/"],
-      "groupName": "hk"
+      "groupName": "hk-group"
     },
     {
       "matchPackageNames": ["/\\beslint\\b/"],
